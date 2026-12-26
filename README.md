@@ -1,5 +1,7 @@
 # phil/delegated-accounts
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/delegated-accounts/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/delegated-accounts)
+
 **Dated delegations from one account to another, a parent for a minor or a colleague at the desk: exact rights,
 checked when acting, the accounts a session acts for, and the delegations that end during a shift.**
 
@@ -38,7 +40,7 @@ moment.
 | The delegations ending during a shift, and the history of those that ended | Implemented |
 | `Rights`: exact names, the rights a grantor lacks, patterns for display | Implemented |
 | The stores in memory, for tests | Implemented |
-| The Doctrine stores and the Symfony integration | Planned |
+| The Doctrine stores and the Symfony integration | Implemented in `phil/delegated-accounts-bundle` |
 
 ## Documentation
 
@@ -49,6 +51,7 @@ moment.
 | [Extension points](doc/extension-points.md) | What an application may replace or add, and when it is stable. |
 | [Testing](doc/testing.md) | The package's tests. |
 | [Reference](doc/reference.md) | Every public type, with its role. |
+| [Upgrading](doc/upgrading.md) | From one version to the next. |
 
 ## Quick start
 

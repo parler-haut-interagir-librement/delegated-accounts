@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=5a36d283b8143eb31404fabae5919957d16fed6482f276b1edaa4fc6162bf7ba -->
+<!-- phil-dev source-sha256=9c5c10c3d19b36e59e9d9ffc02defa573ba5d5d9646ac1f7a6de67d4d80dbc5a -->
 # phil/delegated-accounts
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/delegated-accounts/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/delegated-accounts)
 
 **Délégations datées d'un compte à un autre, d'un parent pour un mineur ou d'une collègue à l'accueil : droits exacts,
 vérifiés au moment d'agir, comptes pour lesquels une session agit, et délégations qui finissent pendant un quart.**
@@ -39,7 +41,7 @@ moment.
 | Les délégations qui finissent pendant un quart, et l'historique de celles qui ont pris fin | Implémenté |
 | `Rights` : noms exacts, droits qui manquent à qui accorde, motifs pour l'affichage | Implémenté |
 | Les magasins en mémoire, pour les tests | Implémenté |
-| Les magasins Doctrine et l'intégration Symfony | Prévu |
+| Les magasins Doctrine et l'intégration Symfony | Implémenté dans `phil/delegated-accounts-bundle` |
 
 ## Documentation
 
@@ -50,6 +52,7 @@ moment.
 | [Points d'extension](doc/fr/extension-points.md) | Ce qu'une application peut remplacer ou ajouter, et quand c'est stable. |
 | [Tests](doc/fr/testing.md) | Les tests du paquet. |
 | [Référence](doc/fr/reference.md) | Chaque type public, avec son rôle. |
+| [Mise à niveau](doc/fr/upgrading.md) | D'une version à la suivante. |
 
 ## Démarrage rapide
 
